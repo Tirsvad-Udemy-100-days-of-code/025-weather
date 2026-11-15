@@ -12,7 +12,7 @@
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
 | 2026-10-13 | Deprecated | Jens Tirsvad Nielsen | S01 | Initial version; accepted by S01 (Product Owner) in chat on 2026-10-13 | [165e91a] |
-| 2026-11-15 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added the baseline milestone MIL-006, its scope coverage, dependency, risk and Gantt entries; filled the milestone links of MIL-001 to MIL-005; updated the open issues about the README template, the traceability matrix and the diagram check; set the domain to education; reviewed in autonomous mode, not independent | pending |
+| 2026-11-15 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added the baseline milestone MIL-006, its scope coverage, dependency, risk and Gantt entries; filled the milestone links of MIL-001 to MIL-005; updated the open issues about the README template, the traceability matrix and the diagram check; set the domain to education; reviewed in autonomous mode, not independent | [3786b5e] |
 
 ---
 
@@ -140,3 +140,4 @@ A No-Go on a gateway returns it to S01 for rework and moves every later date by 
 [milestone-123]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/025-weather/milestone/123
 [MIL-006]: ./milestones/mil-006-framework-baseline.md
 [milestone-536]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/025-weather/milestone/536
+[3786b5e]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/025-weather/commit/3786b5e505c578cf7e7683004bee900f1ea2dd18

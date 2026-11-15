@@ -12,7 +12,7 @@
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
 | 2026-10-13 | Deprecated | Jens Tirsvad Nielsen | AI as stand-in for S01 | Initial version, reviewed in RC-003 (Go) | [165e91a] |
-| 2026-11-15 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Set the domain to education and the rows in ascending order of the PO term (QC-DICT-001 criteria 7 and 8); the terms and definitions are unchanged; reviewed in autonomous mode, not independent | pending |
+| 2026-11-15 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Set the domain to education and the rows in ascending order of the PO term (QC-DICT-001 criteria 7 and 8); the terms and definitions are unchanged; reviewed in autonomous mode, not independent | [3786b5e] |
 
 ---
 
@@ -56,3 +56,4 @@ Maps each Product Owner (PO) term to its professional information technology (IT
 [BC-001]: ./business-case.md
 [SA-001]: ./stakeholder-analysis.md
 [165e91a]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/025-weather/commit/165e91a0183c6351fbfdad53b050bb2918275e6d
+[3786b5e]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/025-weather/commit/3786b5e505c578cf7e7683004bee900f1ea2dd18

@@ -12,7 +12,7 @@
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
 | 2026-10-13 | Deprecated | Jens Tirsvad Nielsen | AI as stand-in for S01 | Initial version, reviewed in RC-001 (Go) | [165e91a] |
-| 2026-11-15 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added objective 15, success criterion 14, a scope item, a constraint exception, an assumption and a risk for the baseline milestone MIL-006; added the link definition of MIL-006; set the domain to education; reviewed in autonomous mode, not independent | pending |
+| 2026-11-15 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added objective 15, success criterion 14, a scope item, a constraint exception, an assumption and a risk for the baseline milestone MIL-006; added the link definition of MIL-006; set the domain to education; reviewed in autonomous mode, not independent | [3786b5e] |
 
 ---
 
@@ -187,3 +187,4 @@ Proceed — the work is small (two lectures, a handful of functions, tests, docu
 [MIL-005]: ./milestones/mil-005-screenshot-wiki-and-finish.md
 [165e91a]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/025-weather/commit/165e91a0183c6351fbfdad53b050bb2918275e6d
 [MIL-006]: ./milestones/mil-006-framework-baseline.md
+[3786b5e]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/025-weather/commit/3786b5e505c578cf7e7683004bee900f1ea2dd18

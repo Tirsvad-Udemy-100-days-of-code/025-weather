@@ -9,7 +9,7 @@
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
-| 2026-11-15 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Initial version; created with the review records of the baseline (autonomous, not independent) | pending |
+| 2026-11-15 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Initial version; created with the review records of the baseline (autonomous, not independent) | [3786b5e] |
 
 ---
 
@@ -100,3 +100,4 @@ Tracks backward and forward links between the artifact instances of Weather Data
 [RC-022]: ./reviews/rc-022-milestone-005-baseline.md
 [RC-023]: ./reviews/rc-023-milestone-006.md
 [RC-024]: ./reviews/rc-024-wiki.md
+[3786b5e]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/025-weather/commit/3786b5e505c578cf7e7683004bee900f1ea2dd18
