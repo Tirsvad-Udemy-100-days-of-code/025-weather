@@ -1,8 +1,6 @@
-> Halaman ini dijana daripada README.md dan wiki/. Perubahan di sini akan ditimpa apabila wiki diterbitkan lagi.
+[English](Home) · [Dansk](Home-da) · **Bahasa Melayu**
 
 > Halaman Bahasa Inggeris adalah yang rasmi; terjemahan ini mengikutinya.
-
-[English](Home) | [Dansk](Home.da) | Bahasa Melayu
 
 # Data Cuaca (hari 25)
 
@@ -47,3 +45,8 @@ python -m weather
 ```
 
 Tambah `--export new_data.csv` untuk turut menulis jadual skor ke fail. README repositori mempunyai persediaan penuh untuk Windows, Linux dan macOS.
+
+## Seterusnya
+
+- [Bermula](Getting-Started-ms)
+- [Dokumen Projek](Project-Documents-ms)

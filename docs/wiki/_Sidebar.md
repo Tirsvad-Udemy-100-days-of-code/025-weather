@@ -1,13 +1,11 @@
-**Weather Data (Day 25)**
-
-English
+**Weather Data (Day 25) wiki**
 
 - [Home](Home)
+- [Getting Started](Getting-Started)
+- [Project Documents](Project-Documents)
 
-Dansk
+**Languages**
 
-- [Hjem](Home.da)
-
-Bahasa Melayu
-
-- [Utama](Home.ms)
+- English: [Home](Home)
+- Dansk: [Hjem](Home-da)
+- Bahasa Melayu: [Utama](Home-ms)

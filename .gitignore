@@ -36,3 +36,6 @@ Thumbs.db
 
 # Local output of the program: the exported table of the lecture
 new_data.csv
+
+# AI prompt logs of the retrofit sessions (kept local)
+/docs/ai-prompts/

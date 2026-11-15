@@ -1,8 +1,6 @@
-> Denne side er genereret fra README.md og wiki/. Ændringer her bliver overskrevet, næste gang wikien udgives.
+[English](Home) · **Dansk** · [Bahasa Melayu](Home-ms)
 
 > Den engelske side er den gældende; denne oversættelse følger den.
-
-[English](Home) | Dansk | [Bahasa Melayu](Home.ms)
 
 # Vejrdata (dag 25)
 
@@ -47,3 +45,8 @@ python -m weather
 ```
 
 Tilføj `--export new_data.csv` for også at skrive tabellen med point til en fil. Repositoriets README har den fulde opsætning til Windows, Linux og macOS.
+
+## Videre
+
+- [Kom godt i gang](Getting-Started-da)
+- [Projektdokumenter](Project-Documents-da)
