@@ -1,6 +1,4 @@
-> This page is generated from README.md and wiki/. Changes made here are overwritten the next time the wiki is published.
-
-English | [Dansk](Home.da) | [Bahasa Melayu](Home.ms)
+**English** · [Dansk](Home-da) · [Bahasa Melayu](Home-ms)
 
 # Weather Data (Day 25)
 
@@ -45,3 +43,8 @@ python -m weather
 ```
 
 Add `--export new_data.csv` to also write the scores table to a file. The README of the repository has the full set-up for Windows, Linux and macOS.
+
+## Next
+
+- [Getting Started](Getting-Started)
+- [Project Documents](Project-Documents)

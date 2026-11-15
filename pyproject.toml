@@ -34,6 +34,8 @@ dev = [
 
 [project.urls]
 Repository = "https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/025-weather"
+Documentation = "https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/025-weather/wiki"
+"Issue tracker" = "https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/025-weather/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
